@@ -1,78 +1,126 @@
-Users
-Sign Up
-As an unregistered and unauthorized user, I want to be able to sign up for the website using a user-friendly sign-up form.
+#User
+##Sign Up
+As an unregistered and unauthorized user, I want to be able to sign up for the website via a sign-up form.
+When I'm on the /signup page:
+I would like to be able to enter my email, username, and preferred password on a clearly laid out form.
+When I enter invalid data on the sign-up form:I would like the website to inform me of the validations I failed to pass. So that I can try again without needing to refill forms I entered valid data into.
+## Log in
+As a registered and unauthorized user, I want to be able to log in to the website via a log-in form.
+When I'm on the /login page:
+I would like to be able to enter my email and password on a clearly laid out form.
+When I enter invalid data on the log-up form:
+I would like the website to inform me of the validations I failed to pass, and repopulate the form with my valid entries (except my password).
+So that I can try again without needing to refill forms I entered valid data into.
+## Demo User
+As an unregistered and unauthorized user, I would like an easy to find and clear button on both the /signup and /login pages to allow me to visit the site as a guest without signing up or logging in.
+When I'm on either the /signup or /login pages:
+I can click on a Demo User button to log me in and allow me access as a normal user.
+So that I can test the site's features and functionality without needing to stop and enter credentials.
+##Log Out
+As a logged in user, I want to log out via an easy to find log out button on the navigation bar.
+While on any page of the site:
+I can log out of my account and be redirected to a page displaying the website.
+So that I can easily log out to keep my information secure.
+# Registry 
+## Create Registry
+As a logged in user, I want to be able to post new Registry.
+When I'm on the /registry page:
+I can write and submit a new registry.
+So that I can share my celebration with the couple.
+## Viewing Registry
+As a logged in user I want to be able to view a selection of the most recent Registry.
+When I'm on the /registry page:
+I can view the posted registry.
+## Updating Registry
+As a logged in user, I want to be able to edit my Registry by clicking an Edit button associated with the Registry anywhere that Registry appears.
+I can click "Edit" to make permanent changes to Registry I have posted.
+So that I can fix any errors I make in my Registry.
+## Deleting Registry
+As a logged in user, I want to be able to delete my Registry by clicking a Delete button associated with the Registry anywhere that Registry appears.
+I can click "Delete" to permanently delete a Registry I have posted.
 
-User Flow:
-Visit the /signup page.
-Fill out the form with valid entries, including email, username, and preferred password.
 
-Allow the user to make corrections and resubmit the form without needing to refill the valid data.
-Log In
-As a registered and unauthorized user, I want to be able to log in to the website using a convenient log-in form.
+# Guestlist 
+## Create Guestlist
+As a logged in user, I want to be able to post a new Guestlist.
+When I'm on the /Guestlist page:
+I can write and submit a new form letting people .
+So that I can share my celebration with the couple.
+## Viewing Guestlist
+As a logged in user I want to be able to view a selection of the most recent Registry.
+When I'm on the /guestlist page:
+I can view the posted guestlist.
+## Deleting Guestlsit
+As a logged in user, I want to be able to delete my guestlist by clicking a Delete button associated with the Guestlist anywhere that Guestlist appears.
+I can click "Delete" to permanently delete a Gueslist I have posted.
 
-User Flow:
-Go to the /login page.
-Enter the email and password in the provided form.
-Enable the user to correct any mistakes and retry logging in without the need to re-enter valid data.
-Demo User
-As an unregistered and unauthorized user, I want an easily accessible button on the /signup and /login pages to explore the site as a guest, without the need to sign up or log in.
 
-User Flow:
-On the /signup or /login page, provide a prominent button labeled "Demo User."
-Clicking the "Demo User" button should instantly log the user in and grant access as a normal user.
-This feature allows users to test the site's features and functionality without entering credentials.
-Log Out
-As a logged-in user, I want a prominent log-out button on the navigation bar for easy access.
 
-User Flow:
-Regardless of the page I'm on, a log-out button should be visible on the navigation bar.
-Clicking the log-out button should log me out of my account and redirect me to a page displaying the website.
-This makes it convenient to log out and ensure the security of my information.
-Registry
-Create Registry
-As a logged-in user, I want to be able to create and post a new registry.
+# Comments 
+## Create Comments
+As a logged in user, I want to be able to post a new comment.
+When I'm on the / page:
+I can write and submit a new comment.
+So that I can share my celebration with the couple.
+## Viewing Comment
+As a logged in user I want to be able to view a selection of the most recent comment.
+When I'm on the / page:
+I can view the posted comment.
+## Updating comment
+As a logged in user, I want to be able to edit my comment by clicking an Edit button associated with the comment anywhere that comment appears.
+I can click "Edit" to make permanent changes to comment I have posted.
+So that I can fix any errors I make in my comment.
+## Deleting comment
+As a logged in user, I want to be able to delete my comment by clicking a Delete button associated with the comment anywhere that Registry appears.
+I can click "Delete" to permanently delete a comment I have posted.
 
-User Flow:
-Go to the /registry page.
-Write and submit a new registry using a form provided on the page.
-After submission, the registry should be posted and shared with the couple.
-Viewing Registry
-As a logged-in user, I want to be able to view a selection of the most recent registries.
+# Song request 
+##Create song list
+As a logged in user, I want to be able to post new song request.
+When I'm on the / page:
+I can write and submit a new song request.
 
-User Flow:
-Visit the /registry page.
-The page should display a selection of the most recent registries, allowing users to browse and explore the listed registries.
-Updating Registry
-As a logged-in user, I want the ability to edit my registry by clicking an "Edit" button associated with my registry wherever it appears.
 
-User Flow:
-Whenever my registry is displayed, there should be an "Edit" button associated with it.
-Clicking the "Edit" button should allow me to make permanent changes to my registry.
-This feature enables me to fix any errors or update my registry as needed.
-Deleting Registry
-As a logged-in user, I want the ability to delete my registry by clicking a "Delete" button associated with my registry wherever it appears.
+## Viewing Song List
+As a logged in user I want to be able to view a selection of the most recent Registry.
+When I'm on the / page:
+I can view the posted song request.
+## Updating Song List
+As a logged in user, I want to be able to edit my song request by clicking an Edit button associated with the song request anywhere that song request appears.
+I can click "Edit" to make permanent changes to the song request I have posted. So that I can fix any errors I make in my Registry.
+## Deleting a song request
+As a logged in user, I want to be able to delete my song request by clicking a Delete button associated with the song request anywhere that song request appears.
+I can click "Delete" to permanently delete a song request I have posted.
 
-User Flow:
-Whenever my registry is displayed, there should be a "Delete" button associated with it.
-Clicking the "Delete" button should permanently remove my registry from the system.
-Creating a Guestlist
-To post a new guestlist as a logged-in user, follow these steps:
 
-Navigate to the /Guestlist page.
-Fill out the guestlist form with the necessary details.
-Submit the form to create and post the guestlist.
-By creating a guestlist, you can share your celebration with the couple and invite others to join.
-Viewing Guestlists
-As a logged-in user, you can easily view a selection of the most recent guestlists. Here's how:
+# Search
+## Create search
+As a logged in user, I want to be able to post search for works
+When I'm on the / page:
+I can write and submit a new search.
+## Viewing a new search
+As a logged in user I want to be able to view a selection of the search.
+When I'm on the / page:
+I can view the search.
+## Updating the Search
+As a logged in user, I want to be able to edit my song request by clicking an Edit button associated with the song request anywhere that song request appears.
+I can click "Edit" to make permanent changes to the song request I have posted. So that I can fix any errors I make in my Registry.
+## Deleting a search request
+As a logged in user, I want to be able to delete my new search request by clicking a Delete button associated with the song request anywhere that song request appears.
+I can click "Delete" to permanently delete the new search.
 
-Go to the /guestlist page.
-Browse through the posted guestlists.
-You can view the details and information provided in each guestlist.
-Deleting a Guestlist
-To delete a guestlist you have posted, you can follow these steps:
-
-Log in to your account.
-Locate the guestlist you wish to delete, which can appear anywhere the guestlist is displayed.
-Look for a "Delete" button associated with the guestlist.
-Click the "Delete" button to permanently remove the guestlist from the platform.
-By providing the option to delete a guestlist, you have control over managing your posted content.
+# AWS (Upload)
+## Upload photos
+As a logged in user, I want to be able to post a photo 
+When I'm on the / page:
+I can write and submit a new photo.
+## Viewing a photo
+As a logged in user I want to be able to view a selection of photos.
+When I'm on the / page:
+I can view photos.
+## Updating the photos
+As a logged in user, I want to be able to edit descriptions by clicking an Edit button associated with the song request anywhere that photo appears.
+I can click "Edit" to make permanent changes to the description I have posted. So that I can fix any errors I make in my description.
+## Deleting a photo 
+As a logged in user, I want to be able to delete my photo by clicking a Delete button associated with the post anywhere that photo appears.
+I can click "Delete" to permanently delete the post.
