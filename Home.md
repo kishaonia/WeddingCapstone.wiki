@@ -1,5 +1,5 @@
 
-<img width="1014" alt="Screenshot 2023-05-16 at 10 40 12 AM" src="https://github.com/kishaonia/WeddingCapstone/assets/110861069/180857a1-66a6-4f57-908f-8e407eaf812e">
+
 
 # User
 ## Sign Up
